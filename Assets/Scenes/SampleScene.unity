@@ -154,6 +154,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: -9180201216479420530, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
     - target: {fileID: -8679921383154817045, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.5448
@@ -194,10 +198,50 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7665430143188659759, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0775ded4ed7360e469b6164c17d2c394, type: 2}
+    - target: {fileID: -7378998920051418284, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
+    - target: {fileID: -3680235294311832111, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
+    - target: {fileID: -3421374987912254421, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
+    - target: {fileID: -3376761779723010355, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
+    - target: {fileID: -3296157115560702756, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
+    - target: {fileID: -798389583689521820, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
+    - target: {fileID: 137599581464395168, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 0775ded4ed7360e469b6164c17d2c394, type: 2}
     - target: {fileID: 919132149155446097, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
       propertyPath: m_Name
       value: mitsuke_broject_off_grid_community_v15
       objectReference: {fileID: 0}
+    - target: {fileID: 2317335599637418387, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: da3984f30f821d94b913697cd3e3b211, type: 2}
+    - target: {fileID: 4704760526842743383, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c889c39a20c4e88428f22254b5795568, type: 2}
     - target: {fileID: 7667587421508899390, guid: 3adcb94f753915a429287ee8bb7cacaf, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
