@@ -1,16 +1,0 @@
-Font: Meiryo  Style: Regular
-Point Size: 135   Padding: 13   SP/PD Ratio: 9.6%
-
-Characters included: 55/58
-Missing characters: 3
-Excluded characters: 0
-
-Characters missing from font file:
-----------------------------------------
-ID: 9	Hex: 9	Char [	]
-ID: 13	Hex: D	Char []
-ID: 10	Hex: A	Char [
-]
-
-Characters excluded from packing:
-----------------------------------------
