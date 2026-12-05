@@ -9,12 +9,20 @@ public class PlayerWalkInputSystem : MonoBehaviour
     public float lookSensitivity = 0.15f;
     public float gravity = -9.81f;
 
+    [Header("Mobile UI Buttons (Optional)")]
+    public HoldButton forwardButton;
+    public HoldButton backButton;
+    public HoldButton leftButton;
+    public HoldButton rightButton;
+
     private CharacterController controller;
     private Transform cameraTransform;
     private InputSystem_Actions inputActions;
 
     private float verticalVelocity = 0.0f;
     private float pitch = 0.0f;
+
+    private bool IsTouchDevice => Touchscreen.current != null || Application.isMobilePlatform;
 
     void Awake()
     {
@@ -26,8 +34,18 @@ public class PlayerWalkInputSystem : MonoBehaviour
     void OnEnable()
     {
         inputActions.Player.Enable();
-        Cursor.lockState = CursorLockMode.Locked;
-        Cursor.visible = false;
+
+        // スマホ・タッチ環境ではカーソルロックを無効化してUIタップを妨げないようにする
+        if (!IsTouchDevice)
+        {
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+        }
+        else
+        {
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
     }
 
     void OnDisable()
@@ -46,10 +64,17 @@ public class PlayerWalkInputSystem : MonoBehaviour
         pitch = Mathf.Clamp(pitch, -80f, 80f);
         cameraTransform.localRotation = Quaternion.Euler(pitch, 0f, 0f);
 
-        // 水平移動（Move: Vector2）
+        // 水平移動（Move: Vector2 + スマホUIボタン）
         Vector2 moveInput = inputActions.Player.Move.ReadValue<Vector2>();
+
+        if (forwardButton != null && forwardButton.IsHeld) moveInput.y += 1f;
+        if (backButton != null && backButton.IsHeld) moveInput.y -= 1f;
+        if (rightButton != null && rightButton.IsHeld) moveInput.x += 1f;
+        if (leftButton != null && leftButton.IsHeld) moveInput.x -= 1f;
+
+        moveInput = Vector2.ClampMagnitude(moveInput, 1f);
+
         Vector3 move = transform.right * moveInput.x + transform.forward * moveInput.y;
-        if (move.magnitude > 1f) move.Normalize();
 
         bool isSprinting = inputActions.Player.Sprint.IsPressed();
         float speed = isSprinting ? sprintSpeed : walkSpeed;
